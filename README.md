@@ -9,18 +9,20 @@
 </p>
 
 <p align="center">
-  <a href="https://ryan-khan.github.io/"><img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ryan--khan.github.io-9b4b22?style=for-the-badge&labelColor=1b2d24" alt="Live Portfolio" /></a>
-  <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/PLAY-BRICKWAY-254032?style=for-the-badge&labelColor=1b2d24" alt="Play BRICKWAY" /></a>
-  <a href="https://ryan-khan.github.io/aharvana-website/"><img src="https://img.shields.io/badge/CLIENT%20SITE-AHARVANA-254032?style=for-the-badge&labelColor=1b2d24" alt="AHARVANA Live" /></a>
-  <a href="https://jeedex.vercel.app"><img src="https://img.shields.io/badge/LIVE%20APP-JEEdex-254032?style=for-the-badge&labelColor=1b2d24" alt="JEEdex Live" /></a>
-  <a href="mailto:ryanromiet@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ryanromiet%40gmail.com-9b4b22?style=for-the-badge&labelColor=1b2d24" alt="Email" /></a>
+  <a href="https://ryan-khan.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ryan--khan.github.io-9b4b22?style=for-the-badge&labelColor=1b2d24" height="28" alt="Live Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/PLAY-BRICKWAY-254032?style=for-the-badge&labelColor=1b2d24" height="28" alt="Play BRICKWAY" /></a>&nbsp;&nbsp;
+  <a href="https://ryan-khan.github.io/aharvana-website/"><img src="https://img.shields.io/badge/LIVE-AHARVANA-254032?style=for-the-badge&labelColor=1b2d24" height="28" alt="AHARVANA Live" /></a>&nbsp;&nbsp;
+  <a href="https://jeedex.vercel.app"><img src="https://img.shields.io/badge/LIVE-JEEdex-254032?style=for-the-badge&labelColor=1b2d24" height="28" alt="JEEdex Live" /></a>&nbsp;&nbsp;
+  <a href="mailto:ryanromiet@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-9b4b22?style=for-the-badge&labelColor=1b2d24" height="28" alt="Email" /></a>
 </p>
 
+<br/>
+
 <p align="center">
-  <a href="https://github.com/Ryan-Khan?tab=repositories"><img src="assets/kpi-1-commits.png" alt="322 Public Commits — View Repositories" width="24%" /></a>
-  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases"><img src="assets/kpi-2-releases.png" alt="104 Published Releases" width="24%" /></a>
-  <a href="https://github.com/Ryan-Khan/BRICKWAY/tags"><img src="assets/kpi-3-tags.png" alt="307 Version Tags" width="24%" /></a>
-  <a href="https://ryan-khan.github.io/#work"><img src="assets/kpi-4-apps.png" alt="3 Live Deployed Apps" width="24%" /></a>
+  <a href="https://github.com/Ryan-Khan?tab=repositories"><img src="assets/kpi-1-commits.png" alt="322 Public Commits — View Repositories" width="23.2%" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases"><img src="assets/kpi-2-releases.png" alt="104 Published Releases" width="23.2%" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/BRICKWAY/tags"><img src="assets/kpi-3-tags.png" alt="307 Version Tags" width="23.2%" /></a>&nbsp;&nbsp;
+  <a href="https://ryan-khan.github.io/#work"><img src="assets/kpi-4-apps.png" alt="3 Live Deployed Apps" width="23.2%" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
@@ -33,11 +35,13 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20GAME-BRICKWAY%20LIVE-9b4b22?style=flat-square&labelColor=1b2d24" alt="Play BRICKWAY" /></a>
-  <a href="https://ryan-khan.github.io/#brickway"><img src="https://img.shields.io/badge/DEEP%20DIVE-OVERVIEW-254032?style=flat-square&labelColor=1b2d24" alt="BRICKWAY Deep Dive" /></a>
-  <a href="https://github.com/Ryan-Khan/BRICKWAY"><img src="https://img.shields.io/badge/SOURCE-GITHUB%20REPO-254032?style=flat-square&labelColor=1b2d24" alt="BRICKWAY Source" /></a>
-  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.227-9b4b22?style=flat-square&labelColor=1b2d24" alt="BRICKWAY Latest Release" /></a>
+  <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20GAME-BRICKWAY%20LIVE-9b4b22?style=flat-square&labelColor=1b2d24" height="22" alt="Play BRICKWAY" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://ryan-khan.github.io/#brickway"><img src="https://img.shields.io/badge/DEEP%20DIVE-OVERVIEW-254032?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Deep Dive" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/BRICKWAY"><img src="https://img.shields.io/badge/SOURCE-GITHUB%20REPO-254032?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Source" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.227-9b4b22?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Latest Release" /></a>
 </p>
+
+<br/>
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#kela-os">
@@ -45,9 +49,9 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://ryan-khan.github.io/#kela-os"><img src="https://img.shields.io/badge/DEEP%20DIVE-OVERVIEW-9b4b22?style=flat-square&labelColor=1b2d24" alt="Kela-OS Deep Dive" /></a>
-  <a href="https://github.com/Ryan-Khan/Kela-OS"><img src="https://img.shields.io/badge/SOURCE-REPO%20%26%20GALLERIES-254032?style=flat-square&labelColor=1b2d24" alt="Kela-OS Source" /></a>
-  <a href="https://github.com/Ryan-Khan/Kela-OS/tree/main/src/ta1480"><img src="https://img.shields.io/badge/HARDWARE-src%2Fta1480-254032?style=flat-square&labelColor=1b2d24" alt="TA-1480 Modules" /></a>
+  <a href="https://ryan-khan.github.io/#kela-os"><img src="https://img.shields.io/badge/DEEP%20DIVE-OVERVIEW-9b4b22?style=flat-square&labelColor=1b2d24" height="22" alt="Kela-OS Deep Dive" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/Kela-OS"><img src="https://img.shields.io/badge/SOURCE-REPO%20%26%20GALLERIES-254032?style=flat-square&labelColor=1b2d24" height="22" alt="Kela-OS Source" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/Kela-OS/tree/main/src/ta1480"><img src="https://img.shields.io/badge/HARDWARE-src%2Fta1480-254032?style=flat-square&labelColor=1b2d24" height="22" alt="TA-1480 Modules" /></a>
 </p>
 
 ### `02 //` Selected Projects
@@ -87,17 +91,19 @@
 
 ### `03 //` Stacks Explored via Vibe Coding *(Minimal Coding Background)*
 <sub><em>These are the languages and tools used inside my AI-assisted repositories — not stacks I hand-write from scratch.</em></sub><br/>
-![C](https://img.shields.io/badge/C-254032?style=flat-square&logo=c&logoColor=white)
-![C++17](https://img.shields.io/badge/C++17-254032?style=flat-square&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-9b4b22?style=flat-square&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-254032?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python%203-254032?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-9b4b22?style=flat-square&logo=javascript&logoColor=white)
-![SDL3](https://img.shields.io/badge/SDL3-254032?style=flat-square)
-![CMake](https://img.shields.io/badge/CMake%20%2F%20Clang-254032?style=flat-square&logo=cmake&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-254032?style=flat-square&logo=threedotjs&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg%208-9b4b22?style=flat-square&logo=ffmpeg&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux%20%2F%20Wayland-254032?style=flat-square&logo=linux&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/C-254032?style=flat-square&logo=c&logoColor=white" height="22" alt="C" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/C++17-254032?style=flat-square&logo=cplusplus&logoColor=white" height="22" alt="C++17" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Rust-9b4b22?style=flat-square&logo=rust&logoColor=white" height="22" alt="Rust" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Go-254032?style=flat-square&logo=go&logoColor=white" height="22" alt="Go" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Python%203-254032?style=flat-square&logo=python&logoColor=white" height="22" alt="Python" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-9b4b22?style=flat-square&logo=javascript&logoColor=white" height="22" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/SDL3-254032?style=flat-square" height="22" alt="SDL3" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CMake%20%2F%20Clang-254032?style=flat-square&logo=cmake&logoColor=white" height="22" alt="CMake" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Three.js-254032?style=flat-square&logo=threedotjs&logoColor=white" height="22" alt="Three.js" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/FFmpeg%208-9b4b22?style=flat-square&logo=ffmpeg&logoColor=white" height="22" alt="FFmpeg" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Linux%20%2F%20Wayland-254032?style=flat-square&logo=linux&logoColor=white" height="22" alt="Linux" />
+</p>
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#beyond">
