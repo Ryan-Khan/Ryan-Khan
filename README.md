@@ -1,6 +1,10 @@
 <p align="center">
   <a href="https://ryan-khan.github.io/">
-    <img src="assets/hero-paper-v6.png" alt="Ryanudeen Khan — Vibe Coder (very minimal programming knowledge) building games, firmware experiments, DSP tools & web apps with AI tools" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v5.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-v5.png">
+      <img src="assets/hero-light-v5.png" alt="Ryanudeen Khan — Vibe Coder (very minimal programming knowledge) building games, firmware experiments, DSP tools & web apps with AI tools" width="100%" />
+    </picture>
   </a>
 </p>
 
