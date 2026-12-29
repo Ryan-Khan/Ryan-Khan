@@ -1,30 +1,54 @@
 <p align="center">
   <a href="https://ryan-khan.github.io/">
-    <img src="assets/hero.png" alt="Ryanudeen Khan — Embedded Firmware, DSP, Games & Web Systems" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png" />
+      <img src="assets/hero-light.png" alt="Ryanudeen Khan — Embedded Firmware, DSP, Games & Web Systems" width="100%" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://ryan-khan.github.io/"><img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ryan--khan.github.io-a05226?style=for-the-badge&labelColor=173a2b" alt="Live Portfolio" /></a>
+  <a href="https://ryan-khan.github.io/"><img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ryan--khan.github.io-a05226?style=for-the-badge&labelColor=0f241b" alt="Live Portfolio" /></a>
   <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/PLAY-BRICKWAY-173a2b?style=for-the-badge&labelColor=0f241b" alt="Play BRICKWAY" /></a>
   <a href="https://ryan-khan.github.io/aharvana-website/"><img src="https://img.shields.io/badge/CLIENT%20SITE-AHARVANA-173a2b?style=for-the-badge&labelColor=0f241b" alt="AHARVANA Live" /></a>
   <a href="https://jeedex.vercel.app"><img src="https://img.shields.io/badge/LIVE%20APP-JEEdex-173a2b?style=for-the-badge&labelColor=0f241b" alt="JEEdex Live" /></a>
-  <a href="mailto:ryanromiet@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ryanromiet%40gmail.com-a05226?style=for-the-badge&labelColor=173a2b" alt="Email" /></a>
+  <a href="mailto:ryanromiet@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ryanromiet%40gmail.com-a05226?style=for-the-badge&labelColor=0f241b" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/kpi.png" alt="322 Public Commits, 104 Published Releases, 307 Version Tags, 3 Live Apps" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/kpi-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/kpi-light.png" />
+    <img src="assets/kpi-light.png" alt="322 Public Commits, 104 Published Releases, 307 Version Tags, 3 Live Apps" width="100%" />
+  </picture>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-### `01 //` Selected Engineering Highlights
+### `01 //` Flagship Builds
 
-#### 🟧 **[BRICKWAY](https://github.com/Ryan-Khan/BRICKWAY)** — `TOP FLAGSHIP` · `v0.227 | Gate 19` · `239 commits` · `227 tags` · [Play Live ↗](https://brickway.embarko.app/)
-Hackathon-born **3D browser open-world driving & adventure game** built across sustained 10–12 hour deep-focus sessions. Features a continuous airport journey (`BW019` → `FUNLUND`), Midtown driving with traffic signals, walk-in shops with 3D items, voiced opening, clamshell flip-phone UI (`Tigger 95`), GitHub Milestones roadmap, automated regression suites, local `v0.239` headless `.cjs` test harnesses, and a native **C++17 / SDL3 / OpenGL** handheld port.
+<p align="center">
+  <a href="https://brickway.embarko.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-brickway-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-brickway-light.png" />
+      <img src="assets/card-brickway-light.png" alt="BRICKWAY v0.227 Flagship 3D Game" width="100%" />
+    </picture>
+  </a>
+</p>
 
-#### 🟩 **[Kela-OS](https://github.com/Ryan-Khan/Kela-OS)** — `EMBEDDED HARDWARE` · `Nokia 2660 Flip (TA-1480)` · `C 720.6 KB`
-RAM-resident dual-display operating interface for the commercial **Nokia 2660 Flip** (Unisoc T107 / `UMS9117`, `SC2720` PMIC) leaving factory firmware untouched. Drives inner `240×320 GC9307` + outer `128×160 GC9104` **SPI displays** with zero-flash flip switching (`SLPOUT` wait, SPI drain) and `GPIO 45` lid polarity; verified `PD_CA7_TOP` deep sleep with **VFPv4 register save/restore** so MP3 decoding survives wake cleanly; `SC2720 RTC` + `EIC1` wake; unused LDO rail gating; and a `GPIO 114` speaker PA limiter (~600 Hz HPF + AGC + soft-knee ceiling) preventing Class-D battery brownouts.
+<p align="center">
+  <a href="https://github.com/Ryan-Khan/Kela-OS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-kela-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-kela-light.png" />
+      <img src="assets/card-kela-light.png" alt="Kela-OS Embedded Dual-Display Interface for Nokia 2660 Flip" width="100%" />
+    </picture>
+  </a>
+</p>
+
+### `02 //` Selected Projects
 
 | Project | Focus | Stack | Highlights | Links |
 | --- | --- | --- | --- | --- |
@@ -33,16 +57,35 @@ RAM-resident dual-display operating interface for the commercial **Nokia 2660 Fl
 | **[R36S](https://github.com/Ryan-Khan/R36S)** `ry@nOS 4.1` | **Embedded Linux** | `C++17` `SDL3` `CMake` `Clang/LLD` | `640×480` handheld launcher cross-compiled for `armhf` Linux with isolated sysroot; **45/45 host checks pass** *(hardware test pending)* | [Repo ↗](https://github.com/Ryan-Khan/R36S) |
 | **[JEEdex](https://github.com/Ryan-Khan/JEEdex)** `v8.8` | **EdTech PWA** | `React` `PWA` `Web Workers` | Peer-used study planner (**38 releases**) with dedicated timer workers, offline fallback & scoped `2002–2026` marks research report | [Live ↗](https://jeedex.vercel.app) · [Repo ↗](https://github.com/Ryan-Khan/JEEdex) |
 
-> **Hardware & Systems Lab** *(experimental / local builds)*: `ryanka-os` (`ryanka-splash.c` `/dev/fb0` C boot bar on Allwinner A33) · `tigger-refs` (`SC2720` Linux driver study) · `r36s-arkos` (SD backup/flash & panel switcher) · `brickway-r36s` (C++17/SDL3/OpenGL port) · `kennel-win95` (USB skin deployer) · **[LiMac (R5)](https://github.com/Ryan-Khan/LiMac)** (Ubuntu GNOME Shell 50 / Wayland).  
-> *Private firmware dumps, USB loaders, and backups are intentionally excluded. Exploratory forks (`Convx`, `WacOS`, `WacOS1`) are not claimed as original work.*
+<details>
+<summary><strong><code>[+]</code> Expand Hardware &amp; Systems Lab (Local / Experimental Builds)</strong></summary>
 
----
+<br/>
+
+| Build | Description |
+| --- | --- |
+| **`ryanka-os` & `goodluckos`** | Allwinner A33 (`GA36-MB-A33`) handheld Linux rootfs overlays, dual-panel support, `test_controls.py` & **`ryanka-splash.c`** (`/dev/fb0` zero-dependency C boot bar) |
+| **`tigger-refs`** | Study of real Linux drivers for Unisoc `UMS9117` / `SC2720` (charger, codec, efuse, RTC, vibrator patches) informing `Kela-OS` |
+| **`r36s-arkos`** | Raw SD card backup/flashing scripts (`sfdisk` partition table backup), display panel switcher & downloader |
+| **`brickway-r36s`** | Native **C++17 + SDL3 + OpenGL** handheld port built with CMake |
+| **`kennel-win95`** | Retro Windows 95 handheld skin, pixel fonts & icon deployer pushed directly over USB |
+| **[`LiMac (R5)`](https://github.com/Ryan-Khan/LiMac)** | Public Ubuntu GNOME Shell 50 / Wayland workspace recovery & startup focus-fix installers |
+
+<sub><em>Private firmware dumps, USB loaders &amp; backups are intentionally excluded. Exploratory forks (<code>Convx</code>, <code>WacOS</code>, <code>WacOS1</code>) carry no original commits and are not claimed.</em></sub>
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 <p align="center">
-  <img src="assets/timeline.png" alt="Engineering Journey: Grades 2-4 Robotics Kits, Arduino Uno, Grade 6 Win 11 on iMac, Repairs & CFW, Shipping Systems" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.png" />
+    <img src="assets/timeline-light.png" alt="Engineering Journey: Grades 2-4 Robotics Kits, Arduino Uno, Grade 6 Win 11 on iMac, Repairs & CFW, Shipping Systems" width="100%" />
+  </picture>
 </p>
 
-### `02 //` Technical Toolkit
+### `03 //` Technical Toolkit
 ![C](https://img.shields.io/badge/C-173a2b?style=flat-square&logo=c&logoColor=white)
 ![C++17](https://img.shields.io/badge/C++17-173a2b?style=flat-square&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-a05226?style=flat-square&logo=rust&logoColor=white)
@@ -56,9 +99,14 @@ RAM-resident dual-display operating interface for the commercial **Nokia 2660 Fl
 ![Linux](https://img.shields.io/badge/Linux%20%2F%20Wayland-173a2b?style=flat-square&logo=linux&logoColor=white)
 
 <p align="center">
-  <img src="assets/beyond.png" alt="Beyond the Workbench: Football with Manikandan Sir, Badminton, Table Tennis, Pickleball, Swimming, Cricket" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/beyond-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/beyond-light.png" />
+    <img src="assets/beyond-light.png" alt="Beyond the Workbench: Football with Manikandan Sir, Badminton, Table Tennis, Pickleball, Swimming, Cricket" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <sub>Interactive version with project filters &amp; Monocraft typography: <a href="https://ryan-khan.github.io/"><strong>ryan-khan.github.io</strong></a> &middot; <a href="mailto:ryanromiet@gmail.com">ryanromiet@gmail.com</a></sub>
+  <sub>Interactive portfolio with custom cursor, 3 themes (Forest / Dark / Paper), marquee &amp; project filters: <a href="https://ryan-khan.github.io/"><strong>ryan-khan.github.io</strong></a> &middot; <a href="mailto:ryanromiet@gmail.com">ryanromiet@gmail.com</a></sub><br/>
+  <sub><em>Auto-adapts to GitHub Light &amp; Dark mode via native <code>&lt;picture&gt;</code> sources.</em></sub>
 </p>
