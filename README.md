@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ryan-khan.github.io/">
-    <img src="assets/hero-paper-v3.png" alt="Ryanudeen Khan — Vibe Coder (very minimal programming knowledge) building games, firmware experiments, DSP tools & web apps with AI tools" width="100%" />
+    <img src="assets/hero-paper-v4.png" alt="Ryanudeen Khan — Vibe Coder (very minimal programming knowledge) building games, firmware experiments, DSP tools & web apps with AI tools" width="100%" />
   </a>
 </p>
 
@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#brickway">
-    <img src="assets/card-brickway-paper.png" alt="BRICKWAY v0.227 Flagship 3D Game — Click for Details" width="100%" />
+    <img src="assets/card-brickway-paper-v2.png" alt="BRICKWAY v0.227 Flagship 3D Game — Click for Details" width="100%" />
   </a>
 </p>
 <p align="center">
@@ -41,7 +41,7 @@
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#kela-os">
-    <img src="assets/card-kela-paper.png" alt="Kela-OS Embedded Dual-Display Interface for Nokia 2660 Flip" width="100%" />
+    <img src="assets/card-kela-paper-v2.png" alt="Kela-OS Embedded Dual-Display Interface for Nokia 2660 Flip" width="100%" />
   </a>
 </p>
 <p align="center">
@@ -54,10 +54,10 @@
 
 | Project | Focus | Repo Stack *(AI-Assisted)* | Highlights | Links |
 | --- | --- | --- | --- | --- |
-| **[reel-lens](https://ryan-khan.github.io/#reel-lens)** `v6.0.0` | **DSP & Polyglot** | `Rust` `Go` `C11` `FFmpeg` `Python` `Node 22` | Vibe-coded zero-API-key 6-engine video analyzer: 12-thread Rust DSP (`χ²` cuts, 3-band crossover), Go HTTP/2 & goroutine pool, C11 `dHash64`/`popcount`, FFT BPM/beat-sync & offline dashboard | [Details ↗](https://ryan-khan.github.io/#reel-lens) · [Repo ↗](https://github.com/Ryan-Khan/reel-lens) |
-| **[aharvana-website](https://ryan-khan.github.io/#aharvana)** `v1.33.0` | **Client Web App** | `JS` `Three.js` `PWA` `Python` | Vibe-coded bilingual `EN ↔ தமிழ்` storefront (**40 releases**), 4-tier GPU/RAM profiler, thermal FPS governor, 14-device Python auditor & baked GPU WebP map atlas (`index.html -53.3%`), tuned via real phone tests | [Live ↗](https://ryan-khan.github.io/aharvana-website/) · [Details ↗](https://ryan-khan.github.io/#aharvana) · [Repo ↗](https://github.com/Ryan-Khan/aharvana-website) |
-| **[R36S](https://ryan-khan.github.io/#r36s)** `ry@nOS 4.1` | **Embedded Linux** | `C++17` `SDL3` `CMake` `Clang/LLD` | Vibe-coded `640×480` handheld launcher using an AI-configured `armhf` Linux toolchain; **45/45 host checks pass** *(hardware test pending)* | [Details ↗](https://ryan-khan.github.io/#r36s) · [Repo ↗](https://github.com/Ryan-Khan/R36S) |
-| **[JEEdex](https://ryan-khan.github.io/#jeedex)** `v8.8` | **EdTech PWA** | `React` `PWA` `Web Workers` | Vibe-coded peer-used study planner (**38 releases**) with dedicated timer workers, offline fallback & scoped `2002–2026` marks research report | [Live ↗](https://jeedex.vercel.app) · [Details ↗](https://ryan-khan.github.io/#jeedex) · [Repo ↗](https://github.com/Ryan-Khan/JEEdex) |
+| <img src="assets/icons/recording.png" width="18" height="18" alt=""/> **[reel-lens](https://ryan-khan.github.io/#reel-lens)** `v6.0.0` | **DSP & Polyglot** | `Rust` `Go` `C11` `FFmpeg` `Python` `Node 22` | Vibe-coded zero-API-key 6-engine video analyzer: 12-thread Rust DSP (`χ²` cuts, 3-band crossover), Go HTTP/2 & goroutine pool, C11 `dHash64`/`popcount`, FFT BPM/beat-sync & offline dashboard | [Details ↗](https://ryan-khan.github.io/#reel-lens) · [Repo ↗](https://github.com/Ryan-Khan/reel-lens) |
+| <img src="assets/icons/con_fav.png" width="18" height="18" alt=""/> **[aharvana-website](https://ryan-khan.github.io/#aharvana)** `v1.33.0` | **Client Web App** | `JS` `Three.js` `PWA` `Python` | Vibe-coded bilingual `EN ↔ தமிழ்` storefront (**40 releases**), 4-tier GPU/RAM profiler, thermal FPS governor, 14-device Python auditor & baked GPU WebP map atlas (`index.html -53.3%`), tuned via real phone tests | [Live ↗](https://ryan-khan.github.io/aharvana-website/) · [Details ↗](https://ryan-khan.github.io/#aharvana) · [Repo ↗](https://github.com/Ryan-Khan/aharvana-website) |
+| <img src="assets/icons/con_gba.png" width="18" height="18" alt=""/> **[R36S](https://ryan-khan.github.io/#r36s)** `ry@nOS 4.1` | **Embedded Linux** | `C++17` `SDL3` `CMake` `Clang/LLD` | Vibe-coded `640×480` handheld launcher using an AI-configured `armhf` Linux toolchain; **45/45 host checks pass** *(hardware test pending)* | [Details ↗](https://ryan-khan.github.io/#r36s) · [Repo ↗](https://github.com/Ryan-Khan/R36S) |
+| <img src="assets/icons/con_dos.png" width="18" height="18" alt=""/> **[JEEdex](https://ryan-khan.github.io/#jeedex)** `v8.8` | **EdTech PWA** | `React` `PWA` `Web Workers` | Vibe-coded peer-used study planner (**38 releases**) with dedicated timer workers, offline fallback & scoped `2002–2026` marks research report | [Live ↗](https://jeedex.vercel.app) · [Details ↗](https://ryan-khan.github.io/#jeedex) · [Repo ↗](https://github.com/Ryan-Khan/JEEdex) |
 
 <details>
 <summary><strong><code>[+]</code> Expand Hardware &amp; Systems Lab (Local / Experimental AI-Assisted Builds)</strong></summary>
