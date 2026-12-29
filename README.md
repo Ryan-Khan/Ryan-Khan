@@ -19,10 +19,10 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/Ryan-Khan?tab=repositories"><img src="assets/kpi-1-commits.png" alt="322 Public Commits — View Repositories" width="23.2%" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases"><img src="assets/kpi-2-releases.png" alt="104 Published Releases" width="23.2%" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Ryan-Khan/BRICKWAY/tags"><img src="assets/kpi-3-tags.png" alt="307 Version Tags" width="23.2%" /></a>&nbsp;&nbsp;
-  <a href="https://ryan-khan.github.io/#work"><img src="assets/kpi-4-apps.png" alt="3 Live Deployed Apps" width="23.2%" /></a>
+  <a href="https://github.com/Ryan-Khan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kpi-1-commits-dark-v4.png"><source media="(prefers-color-scheme: light)" srcset="assets/kpi-1-commits-light-v4.png"><img src="assets/kpi-1-commits-light-v4.png" alt="322 Public Commits — View Repositories" width="23.2%" /></picture></a>&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kpi-2-releases-dark-v4.png"><source media="(prefers-color-scheme: light)" srcset="assets/kpi-2-releases-light-v4.png"><img src="assets/kpi-2-releases-light-v4.png" alt="104 Published Releases" width="23.2%" /></picture></a>&nbsp;&nbsp;
+  <a href="https://github.com/Ryan-Khan/BRICKWAY/tags"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kpi-3-tags-dark-v4.png"><source media="(prefers-color-scheme: light)" srcset="assets/kpi-3-tags-light-v4.png"><img src="assets/kpi-3-tags-light-v4.png" alt="307 Version Tags" width="23.2%" /></picture></a>&nbsp;&nbsp;
+  <a href="https://ryan-khan.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kpi-4-apps-dark-v4.png"><source media="(prefers-color-scheme: light)" srcset="assets/kpi-4-apps-light-v4.png"><img src="assets/kpi-4-apps-light-v4.png" alt="3 Live Deployed Apps" width="23.2%" /></picture></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
@@ -31,7 +31,11 @@
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#brickway">
-    <img src="assets/card-brickway-paper-v3.png" alt="BRICKWAY v0.227 Flagship 3D Game — Click for Details" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-brickway-dark-v4.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-brickway-light-v4.png">
+      <img src="assets/card-brickway-light-v4.png" alt="BRICKWAY v0.227 Flagship 3D Game — Click for Details" width="100%" />
+    </picture>
   </a>
 </p>
 <p align="center">
@@ -45,7 +49,11 @@
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#kela-os">
-    <img src="assets/card-kela-paper-v3.png" alt="Kela-OS Embedded Dual-Display Interface for Nokia 2660 Flip" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-kela-dark-v4.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-kela-light-v4.png">
+      <img src="assets/card-kela-light-v4.png" alt="Kela-OS Embedded Dual-Display Interface for Nokia 2660 Flip" width="100%" />
+    </picture>
   </a>
 </p>
 <p align="center">
@@ -58,10 +66,10 @@
 
 | Project | Focus | Repo Stack *(AI-Assisted)* | Highlights | Links |
 | --- | --- | --- | --- | --- |
-| <img src="assets/icons/paper/recording.png" width="18" height="18" alt=""/> **[reel-lens](https://ryan-khan.github.io/#reel-lens)** `v6.0.0` | **DSP & Polyglot** | `Rust` `Go` `C11` `FFmpeg` `Python` `Node 22` | Vibe-coded zero-API-key 6-engine video analyzer: 12-thread Rust DSP (`χ²` cuts, 3-band crossover), Go HTTP/2 & goroutine pool, C11 `dHash64`/`popcount`, FFT BPM/beat-sync & offline dashboard | [Details ↗](https://ryan-khan.github.io/#reel-lens) · [Repo ↗](https://github.com/Ryan-Khan/reel-lens) |
-| <img src="assets/icons/paper/con_fav.png" width="18" height="18" alt=""/> **[aharvana-website](https://ryan-khan.github.io/#aharvana)** `v1.33.0` | **Client Web App** | `JS` `Three.js` `PWA` `Python` | Vibe-coded bilingual `EN ↔ தமிழ்` storefront (**40 releases**), 4-tier GPU/RAM profiler, thermal FPS governor, 14-device Python auditor & baked GPU WebP map atlas (`index.html -53.3%`), tuned via real phone tests | [Live ↗](https://ryan-khan.github.io/aharvana-website/) · [Details ↗](https://ryan-khan.github.io/#aharvana) · [Repo ↗](https://github.com/Ryan-Khan/aharvana-website) |
-| <img src="assets/icons/paper/con_gba.png" width="18" height="18" alt=""/> **[R36S](https://ryan-khan.github.io/#r36s)** `ry@nOS 4.1` | **Embedded Linux** | `C++17` `SDL3` `CMake` `Clang/LLD` | Vibe-coded `640×480` handheld launcher using an AI-configured `armhf` Linux toolchain; **45/45 host checks pass** *(hardware test pending)* | [Details ↗](https://ryan-khan.github.io/#r36s) · [Repo ↗](https://github.com/Ryan-Khan/R36S) |
-| <img src="assets/icons/paper/con_dos.png" width="18" height="18" alt=""/> **[JEEdex](https://ryan-khan.github.io/#jeedex)** `v8.8` | **EdTech PWA** | `React` `PWA` `Web Workers` | Vibe-coded peer-used study planner (**38 releases**) with dedicated timer workers, offline fallback & scoped `2002–2026` marks research report | [Live ↗](https://jeedex.vercel.app) · [Details ↗](https://ryan-khan.github.io/#jeedex) · [Repo ↗](https://github.com/Ryan-Khan/JEEdex) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/recording.png"><img src="assets/icons/paper/recording.png" width="18" height="18" alt=""/></picture> **[reel-lens](https://ryan-khan.github.io/#reel-lens)** `v6.0.0` | **DSP & Polyglot** | `Rust` `Go` `C11` `FFmpeg` `Python` `Node 22` | Vibe-coded zero-API-key 6-engine video analyzer: 12-thread Rust DSP (`χ²` cuts, 3-band crossover), Go HTTP/2 & goroutine pool, C11 `dHash64`/`popcount`, FFT BPM/beat-sync & offline dashboard | [Details ↗](https://ryan-khan.github.io/#reel-lens) · [Repo ↗](https://github.com/Ryan-Khan/reel-lens) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_fav.png"><img src="assets/icons/paper/con_fav.png" width="18" height="18" alt=""/></picture> **[aharvana-website](https://ryan-khan.github.io/#aharvana)** `v1.33.0` | **Client Web App** | `JS` `Three.js` `PWA` `Python` | Vibe-coded bilingual `EN ↔ தமிழ்` storefront (**40 releases**), 4-tier GPU/RAM profiler, thermal FPS governor, 14-device Python auditor & baked GPU WebP map atlas (`index.html -53.3%`), tuned via real phone tests | [Live ↗](https://ryan-khan.github.io/aharvana-website/) · [Details ↗](https://ryan-khan.github.io/#aharvana) · [Repo ↗](https://github.com/Ryan-Khan/aharvana-website) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_gba.png"><img src="assets/icons/paper/con_gba.png" width="18" height="18" alt=""/></picture> **[R36S](https://ryan-khan.github.io/#r36s)** `ry@nOS 4.1` | **Embedded Linux** | `C++17` `SDL3` `CMake` `Clang/LLD` | Vibe-coded `640×480` handheld launcher using an AI-configured `armhf` Linux toolchain; **45/45 host checks pass** *(hardware test pending)* | [Details ↗](https://ryan-khan.github.io/#r36s) · [Repo ↗](https://github.com/Ryan-Khan/R36S) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_dos.png"><img src="assets/icons/paper/con_dos.png" width="18" height="18" alt=""/></picture> **[JEEdex](https://ryan-khan.github.io/#jeedex)** `v8.8` | **EdTech PWA** | `React` `PWA` `Web Workers` | Vibe-coded peer-used study planner (**38 releases**) with dedicated timer workers, offline fallback & scoped `2002–2026` marks research report | [Live ↗](https://jeedex.vercel.app) · [Details ↗](https://ryan-khan.github.io/#jeedex) · [Repo ↗](https://github.com/Ryan-Khan/JEEdex) |
 
 <details>
 <summary><strong><code>[+]</code> Expand Hardware &amp; Systems Lab (Local / Experimental AI-Assisted Builds)</strong></summary>
@@ -85,12 +93,17 @@
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#journey">
-    <img src="assets/timeline-paper.png" alt="Engineering Journey: Grades 2-4 Robotics Kits, Arduino Uno, Grade 6 Win 11 on iMac, Repairs & CFW, Shipping Systems" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark-v4.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light-v4.png">
+      <img src="assets/timeline-light-v4.png" alt="Engineering Journey: Grades 2-4 Robotics Kits, Arduino Uno, Grade 6 Win 11 on iMac, Repairs & CFW, Vibe Coding" width="100%" />
+    </picture>
   </a>
 </p>
 
 ### `03 //` Stacks Explored via Vibe Coding *(Minimal Coding Background)*
 <sub><em>These are the languages and tools used inside my AI-assisted repositories — not stacks I hand-write from scratch.</em></sub><br/>
+
 <p align="left">
   <img src="https://img.shields.io/badge/C-254032?style=flat-square&logo=c&logoColor=white" height="22" alt="C" />&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/C++17-254032?style=flat-square&logo=cplusplus&logoColor=white" height="22" alt="C++17" />&nbsp;&nbsp;
@@ -107,10 +120,14 @@
 
 <p align="center">
   <a href="https://ryan-khan.github.io/#beyond">
-    <img src="assets/beyond-paper.png" alt="Beyond the Workbench: Football with Manikandan Sir, Badminton, Table Tennis, Pickleball, Swimming, Cricket" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/beyond-dark-v4.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/beyond-light-v4.png">
+      <img src="assets/beyond-light-v4.png" alt="Beyond the Workbench: Football with Manikandan Sir, Badminton, Table Tennis, Pickleball, Swimming, Cricket" width="100%" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <sub>Archival Paper Edition &middot; Vibe coder (very minimal programming knowledge) &middot; Interactive portfolio with custom cursor, deep-dive modals &amp; <strong>Play Live</strong> links: <a href="https://ryan-khan.github.io/"><strong>ryan-khan.github.io</strong></a> &middot; <a href="mailto:ryanromiet@gmail.com">ryanromiet@gmail.com</a></sub>
+  <sub>Auto Dark / Light Edition &middot; Vibe coder (very minimal programming knowledge) &middot; Interactive portfolio with custom cursor, deep-dive modals &amp; <strong>Play Live</strong> links: <a href="https://ryan-khan.github.io/"><strong>ryan-khan.github.io</strong></a> &middot; <a href="mailto:ryanromiet@gmail.com">ryanromiet@gmail.com</a></sub>
 </p>
