@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://ryan-khan.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ryan--khan.github.io-9b4b22?style=for-the-badge&labelColor=1b2d24" height="28" alt="Live Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/PLAY-BRICKWAY-254032?style=for-the-badge&labelColor=1b2d24" height="28" alt="Play BRICKWAY" /></a>&nbsp;&nbsp;
-  <a href="https://ryan-khan.github.io/aharvana-website/"><img src="https://img.shields.io/badge/LIVE-AHARVANA-254032?style=for-the-badge&labelColor=1b2d24" height="28" alt="AHARVANA Live" /></a>&nbsp;&nbsp;
-  <a href="https://jeedex.vercel.app"><img src="https://img.shields.io/badge/LIVE-JEEdex-254032?style=for-the-badge&labelColor=1b2d24" height="28" alt="JEEdex Live" /></a>&nbsp;&nbsp;
-  <a href="mailto:ryanromiet@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-9b4b22?style=for-the-badge&labelColor=1b2d24" height="28" alt="Email" /></a>
+  <a href="https://ryan-khan.github.io/"><img src="assets/nav-1-portfolio.png" width="18%" alt="Live Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://brickway.embarko.app/"><img src="assets/nav-2-brickway.png" width="18%" alt="Play BRICKWAY" /></a>&nbsp;&nbsp;
+  <a href="https://ryan-khan.github.io/aharvana-website/"><img src="assets/nav-3-aharvana.png" width="18%" alt="AHARVANA Live" /></a>&nbsp;&nbsp;
+  <a href="https://jeedex.vercel.app"><img src="assets/nav-4-jeedex.png" width="18%" alt="JEEdex Live" /></a>&nbsp;&nbsp;
+  <a href="mailto:ryanromiet@gmail.com"><img src="assets/nav-5-email.png" width="18%" alt="Email Me" /></a>
 </p>
 
 <br/>
