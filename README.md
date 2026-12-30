@@ -9,6 +9,15 @@
 </p>
 
 <p align="center">
+  <a href="https://ryan-khan.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=E09A68&center=true&vCenter=true&width=720&lines=Building+3D+games%2C+custom+TV+%26+handheld+OS+builds+with+AI+tools;BRICKWAY+%C2%B7+TIGGER+%E0%A4%95%E0%A4%BE+%E0%A4%9F%E0%A5%80%E0%A4%B5%E0%A5%80+%C2%B7+Kela-OS+%C2%B7+reel-lens+%C2%B7+AHARVANA;Zero-bloat+software+%C2%B7+Real-device+tested+%C2%B7+Vibe+coded" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=9B4B22&center=true&vCenter=true&width=720&lines=Building+3D+games%2C+custom+TV+%26+handheld+OS+builds+with+AI+tools;BRICKWAY+%C2%B7+TIGGER+%E0%A4%95%E0%A4%BE+%E0%A4%9F%E0%A5%80%E0%A4%B5%E0%A5%80+%C2%B7+Kela-OS+%C2%B7+reel-lens+%C2%B7+AHARVANA;Zero-bloat+software+%C2%B7+Real-device+tested+%C2%B7+Vibe+coded" alt="Typing tagline" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <sub><strong>Full transparency:</strong> I am a <strong>vibe coder with very minimal programming knowledge</strong>. The projects below were built by directing AI coding tools, testing on real devices/phones, catching bugs &amp; lag, and iterating over long sessions &mdash; not by hand-writing low-level code from scratch.</sub>
 </p>
 
@@ -74,6 +83,7 @@
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_fav.png"><img src="assets/icons/paper/con_fav.png" width="18" height="18" alt=""/></picture> **[aharvana-website](https://ryan-khan.github.io/#aharvana)** `v1.33.0` | **Client Web App** | `JS` `Three.js` `PWA` `Python` | Vibe-coded bilingual `EN ↔ தமிழ்` storefront (**40 releases**), 4-tier GPU/RAM profiler, thermal FPS governor, 14-device Python auditor & baked GPU WebP map atlas (`index.html -53.3%`), tuned via real phone tests | [Live ↗](https://ryan-khan.github.io/aharvana-website/) · [Details ↗](https://ryan-khan.github.io/#aharvana) · [Repo ↗](https://github.com/Ryan-Khan/aharvana-website) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_gba.png"><img src="assets/icons/paper/con_gba.png" width="18" height="18" alt=""/></picture> **[R36S](https://ryan-khan.github.io/#r36s)** `ry@nOS 4.1` | **Embedded Linux** | `C++17` `SDL3` `CMake` `Clang/LLD` | Vibe-coded `640×480` handheld launcher using an AI-configured `armhf` Linux toolchain; **45/45 host checks pass** *(hardware test pending)* | [Details ↗](https://ryan-khan.github.io/#r36s) · [Repo ↗](https://github.com/Ryan-Khan/R36S) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_dos.png"><img src="assets/icons/paper/con_dos.png" width="18" height="18" alt=""/></picture> **[JEEdex](https://ryan-khan.github.io/#jeedex)** `v8.8` | **EdTech PWA** | `React` `PWA` `Web Workers` | Vibe-coded peer-used study planner (**38 releases**) with dedicated timer workers, offline fallback & scoped `2002–2026` marks research report | [Live ↗](https://jeedex.vercel.app) · [Details ↗](https://ryan-khan.github.io/#jeedex) · [Repo ↗](https://github.com/Ryan-Khan/JEEdex) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/con_snes.png"><img src="assets/icons/paper/con_snes.png" width="18" height="18" alt=""/></picture> **[TiggerKaTV](https://github.com/Ryan-Khan/TiggerKaTV)** `v3.4` | **Android TV OS** | `Java` `SDK 25` `Monocraft` `ADB` | Native ad-free Fire TV Stick 4K (`mantis`) launcher (`TIGGER का टीवी`): 13 pixel banners, frosted bokeh scroll, 4 themes & **7-tab Control Center** (in-app Wi-Fi password & BT) | [APK ↗](https://github.com/Ryan-Khan/TiggerKaTV/raw/main/TiggerKaTV.apk) · [Repo ↗](https://github.com/Ryan-Khan/TiggerKaTV) |
 
 <details>
 <summary><strong><code>[+]</code> Expand Hardware &amp; Systems Lab (Local / Experimental AI-Assisted Builds)</strong></summary>
@@ -105,7 +115,36 @@
   </a>
 </p>
 
-### `03 //` Stacks Explored via Vibe Coding *(Minimal Coding Background)*
+### `03 //` Live GitHub Telemetry *(Auto-Updating)*
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Ryan-Khan&show_icons=true&hide_border=false&bg_color=151a18&title_color=e09a68&icon_color=e09a68&text_color=f1eada&border_color=2f3c36&border_radius=8" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Ryan-Khan&show_icons=true&hide_border=false&bg_color=f4efe4&title_color=9b4b22&icon_color=9b4b22&text_color=1a1e1d&border_color=cfc6b4&border_radius=8" alt="Ryan-Khan GitHub Stats" height="162" />
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Khan&layout=compact&langs_count=8&hide_border=false&bg_color=151a18&title_color=e09a68&text_color=f1eada&border_color=2f3c36&border_radius=8" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Khan&layout=compact&langs_count=8&hide_border=false&bg_color=f4efe4&title_color=9b4b22&text_color=1a1e1d&border_color=cfc6b4&border_radius=8" alt="Top Languages" height="162" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ryan-Khan&background=151A18&border=2F3C36&stroke=2F3C36&ring=E09A68&fire=E09A68&currStreakNum=F1EADA&sideNums=F1EADA&currStreakLabel=E09A68&sideLabels=AAB0A8&dates=AAB0A8&border_radius=8" />
+    <img src="https://streak-stats.demolab.com/?user=Ryan-Khan&background=F4EFE4&border=CFC6B4&stroke=CFC6B4&ring=9B4B22&fire=9B4B22&currStreakNum=1A1E1D&sideNums=1A1E1D&currStreakLabel=9B4B22&sideLabels=5E5A52&dates=5E5A52&border_radius=8" alt="GitHub Streak" height="158" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Ryan-Khan&bg_color=151a18&color=e09a68&line=e09a68&point=f1eada&area=true&area_color=254032&hide_border=false&custom_title=Contribution%20Activity%20%E2%80%94%20Ryan-Khan" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ryan-Khan&bg_color=f4efe4&color=1a1e1d&line=9b4b22&point=254032&area=true&area_color=d9cdb8&hide_border=false&custom_title=Contribution%20Activity%20%E2%80%94%20Ryan-Khan" alt="Contribution Activity Graph" width="96%" />
+  </picture>
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+### `04 //` Stacks Explored via Vibe Coding *(Minimal Coding Background)*
 <sub><em>These are the languages and tools used inside my AI-assisted repositories — not stacks I hand-write from scratch.</em></sub><br/>
 
 <p align="left">
@@ -130,6 +169,10 @@
       <img src="assets/beyond-light-v4.png" alt="Beyond the Workbench: Football with Manikandan Sir, Badminton, Table Tennis, Pickleball, Swimming, Cricket" width="100%" />
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <sub><strong>Also Beyond the Workbench:</strong> Powerlifting (Bench) &middot; Chess &middot; Video Gaming (Minecraft, Roblox, Valorant)</sub>
 </p>
 
 <p align="center">
