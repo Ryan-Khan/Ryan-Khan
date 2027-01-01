@@ -47,7 +47,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-brickway-dark-v4.png">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-brickway-light-v4.png">
-      <img src="assets/card-brickway-light-v4.png" alt="BRICKWAY v0.227 Flagship 3D Game — Click for Details" width="100%" />
+      <img src="assets/card-brickway-light-v4.png" alt="BRICKWAY v0.230 / v16 Flagship 3D Game — Click for Details" width="100%" />
     </picture>
   </a>
 </p>
@@ -55,7 +55,7 @@
   <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20GAME-BRICKWAY%20LIVE-9b4b22?style=flat-square&labelColor=1b2d24" height="22" alt="Play BRICKWAY" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://ryan-khan.github.io/#brickway"><img src="https://img.shields.io/badge/DEEP%20DIVE-OVERVIEW-254032?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Deep Dive" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Ryan-Khan/BRICKWAY"><img src="https://img.shields.io/badge/SOURCE-GITHUB%20REPO-254032?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Source" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.227-9b4b22?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Latest Release" /></a>
+  <a href="https://github.com/Ryan-Khan/BRICKWAY/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.230%20%C2%B7%20v16-9b4b22?style=flat-square&labelColor=1b2d24" height="22" alt="BRICKWAY Latest Release" /></a>
 </p>
 
 <br/>
